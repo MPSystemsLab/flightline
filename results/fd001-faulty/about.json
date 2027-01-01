@@ -1,0 +1,8 @@
+{
+  "run_id": "fd001-faulty-1",
+  "input_fingerprint": "94ae00e16b32c33096fa7933914bdc3a031b6ebcb671c55cc0c91cab850a4f96",
+  "python": "3.12.3",
+  "spark": "4.3.0",
+  "delta": "4.5.0",
+  "system": "Linux x86_64"
+}

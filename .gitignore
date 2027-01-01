@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+# Downloaded NASA files. Their terms are not stated, so they stay out of git.
+data/
+# Local tables, rebuilt by running the pipeline
+lakehouse/
+derby.log
+spark-warehouse/
+metastore_db/

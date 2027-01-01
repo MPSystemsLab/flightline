@@ -1,0 +1,8 @@
+{
+  "run_id": "toy-1",
+  "input_fingerprint": "c12b22c812107d9d64f2df803961d92e245b3d085e1c45659228186c737cecfb",
+  "python": "3.12.3",
+  "spark": "4.3.0",
+  "delta": "4.5.0",
+  "system": "Linux x86_64"
+}

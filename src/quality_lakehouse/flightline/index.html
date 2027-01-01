@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Flightline · Engine data quality</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell bar">
+        <div class="brand"><img src="/mark.svg" width="36" height="36" alt="" />Flightline</div>
+        <nav aria-label="Workspace">
+          <button data-page="review" aria-pressed="true">
+            <i data-icon="panels"></i>Batch review
+          </button>
+          <button data-page="lab" aria-pressed="false">
+            <i data-icon="refresh"></i>Replay lab<span id="running" hidden></span>
+          </button>
+        </nav>
+        <div class="spacer"></div>
+        <span class="environment"><i data-icon="database"></i> Local workspace</span>
+        <button id="guide"><i data-icon="help"></i> Guide</button>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="heading">
+        <div class="title">
+          <h1 id="title">Batch review</h1>
+          <div class="anchor">
+            <button id="choose" class="btn white" aria-expanded="false" aria-controls="batches">
+              <i data-icon="layers"></i><span id="current">Fleet sample</span
+              ><i data-icon="down"></i>
+            </button>
+            <div id="batches" class="menu" hidden></div>
+          </div>
+        </div>
+        <div class="actions">
+          <div class="anchor" id="exports">
+            <button class="btn white" id="download" aria-expanded="false" aria-controls="formats">
+              <i data-icon="download"></i>Export<i data-icon="down"></i>
+            </button>
+            <div class="menu" id="formats" hidden>
+              <button id="csv">
+                <i data-icon="list"></i><span>Engine list · CSV<small id="csvCount"></small></span>
+              </button>
+              <button id="report">
+                <i data-icon="file"></i
+                ><span>Batch report · JSON<small>Both runs and replay evidence</small></span>
+              </button>
+            </div>
+          </div>
+          <button class="btn primary" id="compare"><i data-icon="compare"></i>Compare runs</button>
+          <button class="btn white" id="back" hidden><i data-icon="left"></i>Back to review</button>
+        </div>
+      </div>
+      <div id="problem" class="notice" role="alert" hidden></div>
+      <div id="loading" role="status">Loading saved Spark results…</div>
+      <section id="review" hidden aria-label="Review a batch">
+        <div id="stage" hidden></div>
+        <div id="summary" class="summary"></div>
+        <div class="grid">
+          <section class="panel queue" aria-labelledby="queueHeading">
+            <div class="queue-head">
+              <h2 id="queueHeading">Engine queue</h2>
+              <div class="segment" aria-label="Filter by status" role="group" id="status"></div>
+            </div>
+            <div class="filters">
+              <label class="search"
+                ><i data-icon="search"></i
+                ><input
+                  id="search"
+                  type="search"
+                  maxlength="60"
+                  placeholder="Search engine or finding"
+                  aria-label="Search engine or finding"
+                /><kbd>/</kbd></label
+              >
+              <div class="anchor">
+                <button class="btn white" id="filter" aria-controls="options" aria-expanded="false">
+                  <i data-icon="sliders"></i>Filters<span id="applied" hidden></span>
+                </button>
+                <div id="options" class="menu" hidden>
+                  <label id="splitLabel">Data split<select id="split"></select></label>
+                  <label>Finding<select id="issue"></select></label
+                  ><label class="pending"
+                    ><input id="pending" type="checkbox" />Unreviewed holds only</label
+                  ><button id="clearFilter" class="link">Reset filters</button>
+                </div>
+              </div>
+            </div>
+            <div id="rows"></div>
+            <div class="pager">
+              <span id="range" role="status"></span><span id="progress"></span>
+              <div class="pair">
+                <button id="prev" class="square" aria-label="Previous page">
+                  <i data-icon="left"></i></button
+                ><button id="next" class="square" aria-label="Next page">
+                  <i data-icon="right"></i>
+                </button>
+              </div>
+            </div>
+          </section>
+          <section
+            class="panel detail"
+            aria-label="Engine detail"
+            id="detail"
+            tabindex="-1"
+          ></section>
+        </div>
+      </section>
+      <section id="lab" hidden aria-label="Spark replay lab"></section>
+      <footer>
+        <span><i data-icon="shield"></i>Simulated data only · No operational use</span
+        ><span id="source"></span>
+      </footer>
+    </main>
+    <dialog id="modal" aria-labelledby="modalTitle">
+      <div class="modalHead">
+        <h2 id="modalTitle"></h2>
+        <button class="square" id="close" aria-label="Close dialog"><i data-icon="x"></i></button>
+      </div>
+      <div id="body"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

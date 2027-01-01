@@ -1,0 +1,145 @@
+{
+  "name": "toy",
+  "incoming": {
+    "run_id": "toy-incoming",
+    "raw_rows": 9,
+    "invalid_rows": 1,
+    "accepted_engines": 1,
+    "held_engines": 4,
+    "eligible_rows": 2,
+    "fingerprint": "c12b22c812107d9d64f2df803961d92e245b3d085e1c45659228186c737cecfb",
+    "engines": [
+      {
+        "split": "toy",
+        "engine": 1,
+        "expected": 2,
+        "received": 2,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "toy",
+        "engine": 2,
+        "expected": 2,
+        "received": 3,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "duplicate_reading",
+            "cycle": 2,
+            "line": 4,
+            "detail": "on lines 4, 5"
+          }
+        ]
+      },
+      {
+        "split": "toy",
+        "engine": 3,
+        "expected": 3,
+        "received": 2,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "missing_cycle",
+            "cycle": 2,
+            "line": null,
+            "detail": "expected by the manifest"
+          }
+        ]
+      },
+      {
+        "split": "toy",
+        "engine": 4,
+        "expected": 2,
+        "received": 2,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "invalid_row",
+            "cycle": 2,
+            "line": 9,
+            "detail": "sensor_1 is not a usable number: oops"
+          }
+        ]
+      },
+      {
+        "split": "toy",
+        "engine": 5,
+        "expected": 2,
+        "received": 0,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "absent_engine",
+            "cycle": null,
+            "line": null,
+            "detail": "expected 2 cycles, found none"
+          }
+        ]
+      }
+    ],
+    "visible": 2,
+    "unique": 2
+  },
+  "corrected": {
+    "run_id": "toy-corrected",
+    "raw_rows": 11,
+    "invalid_rows": 0,
+    "accepted_engines": 5,
+    "held_engines": 0,
+    "eligible_rows": 11,
+    "fingerprint": "fbc41683b0ac285c33184450dd6f7028c4e926ffb4717b99197d5b1335ccffa4",
+    "engines": [
+      {
+        "split": "toy",
+        "engine": 1,
+        "expected": 2,
+        "received": 2,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "toy",
+        "engine": 2,
+        "expected": 2,
+        "received": 2,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "toy",
+        "engine": 3,
+        "expected": 3,
+        "received": 3,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "toy",
+        "engine": 4,
+        "expected": 2,
+        "received": 2,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "toy",
+        "engine": 5,
+        "expected": 2,
+        "received": 2,
+        "status": "accepted",
+        "findings": []
+      }
+    ],
+    "visible": 11,
+    "unique": 11
+  },
+  "replay": {
+    "run_id": "toy-corrected",
+    "first": 11,
+    "second": 11,
+    "distinct": 11,
+    "publications": 1,
+    "same_timestamp": true
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "name": "fleet",
+  "incoming": {
+    "run_id": "fleet-incoming",
+    "raw_rows": 78,
+    "invalid_rows": 1,
+    "accepted_engines": 8,
+    "held_engines": 4,
+    "eligible_rows": 53,
+    "fingerprint": "2cc41e7776a81f032e2fec8ff54dfda43e7877b0da82b06466d8c3f136df622a",
+    "engines": [
+      {
+        "split": "fleet",
+        "engine": 1,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 2,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 3,
+        "expected": 5,
+        "received": 10,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "duplicate_reading",
+            "cycle": 1,
+            "line": 15,
+            "detail": "on lines 15, 20"
+          },
+          {
+            "reason": "duplicate_reading",
+            "cycle": 2,
+            "line": 16,
+            "detail": "on lines 16, 21"
+          },
+          {
+            "reason": "duplicate_reading",
+            "cycle": 3,
+            "line": 17,
+            "detail": "on lines 17, 22"
+          },
+          {
+            "reason": "duplicate_reading",
+            "cycle": 4,
+            "line": 18,
+            "detail": "on lines 18, 23"
+          },
+          {
+            "reason": "duplicate_reading",
+            "cycle": 5,
+            "line": 19,
+            "detail": "on lines 19, 24"
+          }
+        ]
+      },
+      {
+        "split": "fleet",
+        "engine": 4,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 5,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 6,
+        "expected": 7,
+        "received": 7,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 7,
+        "expected": 4,
+        "received": 0,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "absent_engine",
+            "cycle": null,
+            "line": null,
+            "detail": "expected 4 cycles, found none"
+          }
+        ]
+      },
+      {
+        "split": "fleet",
+        "engine": 8,
+        "expected": 5,
+        "received": 5,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 9,
+        "expected": 8,
+        "received": 7,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "missing_cycle",
+            "cycle": 3,
+            "line": null,
+            "detail": "expected by the manifest"
+          }
+        ]
+      },
+      {
+        "split": "fleet",
+        "engine": 10,
+        "expected": 7,
+        "received": 7,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 11,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 12,
+        "expected": 8,
+        "received": 8,
+        "status": "held",
+        "findings": [
+          {
+            "reason": "invalid_row",
+            "cycle": 6,
+            "line": 76,
+            "detail": "sensor_1 is not a usable number: oops"
+          }
+        ]
+      }
+    ],
+    "visible": 53,
+    "unique": 53
+  },
+  "corrected": {
+    "run_id": "fleet-corrected",
+    "raw_rows": 78,
+    "invalid_rows": 0,
+    "accepted_engines": 12,
+    "held_engines": 0,
+    "eligible_rows": 78,
+    "fingerprint": "42dd8c3e93f6be7c0ce59b1ae66caf205c8d1b327ac4bd93c9fb9c44ef84741a",
+    "engines": [
+      {
+        "split": "fleet",
+        "engine": 1,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 2,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 3,
+        "expected": 5,
+        "received": 5,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 4,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 5,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 6,
+        "expected": 7,
+        "received": 7,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 7,
+        "expected": 4,
+        "received": 4,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 8,
+        "expected": 5,
+        "received": 5,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 9,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 10,
+        "expected": 7,
+        "received": 7,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 11,
+        "expected": 6,
+        "received": 6,
+        "status": "accepted",
+        "findings": []
+      },
+      {
+        "split": "fleet",
+        "engine": 12,
+        "expected": 8,
+        "received": 8,
+        "status": "accepted",
+        "findings": []
+      }
+    ],
+    "visible": 78,
+    "unique": 78
+  },
+  "replay": {
+    "run_id": "fleet-corrected",
+    "first": 78,
+    "second": 78,
+    "distinct": 78,
+    "publications": 1,
+    "same_timestamp": true
+  }
+}

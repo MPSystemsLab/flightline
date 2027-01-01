@@ -1,0 +1,5 @@
+split,engine,cycle,line_number,reason,detail
+toy,2,2,4,duplicate_reading,"on lines 4, 5"
+toy,3,2,,missing_cycle,expected by the manifest
+toy,4,2,9,invalid_row,sensor_1 is not a usable number: oops
+toy,5,,,absent_engine,"expected 2 cycles, found none"

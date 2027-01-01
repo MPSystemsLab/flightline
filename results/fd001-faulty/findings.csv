@@ -1,0 +1,4 @@
+split,engine,cycle,line_number,reason,detail
+test,1,5,5,duplicate_reading,"on lines 5, 6"
+test,3,4,85,invalid_row,sensor_1 is not a usable number: oops
+train,2,2,,missing_cycle,expected by the manifest
